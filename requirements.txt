@@ -1,0 +1,6 @@
+streamlit>=1.36,<2
+yt-dlp>=2024.8.6
+faster-whisper>=1.0.3
+torch>=2.2
+google-genai>=1.0
+opencv-python-headless>=4.10
